@@ -4,6 +4,8 @@
 
 Deterministic SVG face avatars from a seed string. The same seed always renders the same face. Single file with zero dependencies, returns an SVG string you can drop into any frontend.
 
+[View live avatar demo.](https://avatars.5t34k.com/)
+
 Built for the [Nowhere forum](https://hostednowhere.com/forum), where every post needs a face derived from a Nostr pubkey. Pulled out as a standalone repo so other projects can use it.
 
 ([nowhere source](https://github.com/5t34k/nowhere))
